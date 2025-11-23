@@ -20,3 +20,4 @@ Once models are downloaded the first time, everything runs fully offline on your
 ```bash
 git clone <your-repo-url>.git
 cd offline_rag_pdf
+# Rag_project
